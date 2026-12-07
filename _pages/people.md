@@ -7,16 +7,23 @@ nav: true
 nav_order: 5
 ---
 
-<div class="row justify-content-sm-center">
-    <div class="col-sm-10 mt-3 mt-md-0">
-        {% include figure.html path="assets/img/lab_photo.jpeg" title="example image" class="img-fluid rounded z-depth-1" %}
+<div class="container mb-5">
+    <h3 class="text-center mb-4">Principal Investigator</h3>
+    <div class="row justify-content-center">
+        <div class="col-md-8 text-center">
+            <div class="mx-auto" style="max-width: 230px;">
+                {% include figure.html path="assets/img/prof_pic.jpg" title="Peyman Abbaszadeh" class="img-fluid rounded z-depth-1" %}
+            </div>
+            <h4 class="mt-3 mb-1"><a href="{{ '/' | relative_url }}">Peyman Abbaszadeh, Ph.D.</a></h4>
+            <p class="mb-1">Assistant Professor &amp; Lab Director</p>
+            <p class="mb-1">Department of Civil and Environmental Engineering<br>Portland State University</p>
+            <p><a href="mailto:pabbaszadeh@pdx.edu">pabbaszadeh@pdx.edu</a></p>
+        </div>
     </div>
 </div>
 
-<br>
-<br>
-
 <div class="container">
+    <h4 class="mt-4 mb-4" style="display: inline-block; border-bottom: 3px solid currentColor; padding-bottom: 5px;">Current Lab Members</h4>
     <!-- First Row with the first two students -->
     <div class="row">
         <!-- First Student Profile -->
@@ -225,6 +232,15 @@ nav_order: 5
 
 
 
+
+<div class="container mt-4 mb-4">
+    <h4 class="text-center mb-4">Lab Group Photo</h4>
+<div class="row justify-content-sm-center">
+    <div class="col-sm-10 mt-3 mt-md-0">
+        {% include figure.html path="assets/img/lab_photo.jpeg" title="example image" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+</div>
 
 <div style="display: none;">
     <strong style="font-size: 20px;">PhD Opportunity:</strong><br>
