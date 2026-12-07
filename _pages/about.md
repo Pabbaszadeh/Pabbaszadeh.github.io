@@ -3,7 +3,6 @@
 layout: about
 title: Hydrologic Modeling and Assimilation Lab
 permalink: /
-subtitle: 
 
 news: true
 selected_papers: false
