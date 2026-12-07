@@ -1,6 +1,6 @@
 ---
 layout: about
-title: Hydrologic Modeling and Assimilation Lab
+title:
 permalink: /
 
 news: true
