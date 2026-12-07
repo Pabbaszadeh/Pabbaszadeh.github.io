@@ -2,6 +2,7 @@
 layout: about
 title:
 permalink: /
+nav: false
 
 news: true
 selected_papers: false
