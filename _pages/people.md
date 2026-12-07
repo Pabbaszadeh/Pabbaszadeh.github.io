@@ -14,7 +14,7 @@ nav_order: 5
             <div class="mx-auto" style="max-width: 230px;">
                 {% include figure.html path="assets/img/prof_pic.jpg" title="Peyman Abbaszadeh" class="img-fluid rounded z-depth-1" %}
             </div>
-            <h4 class="mt-3 mb-1"><a href="{{ '/' | relative_url }}">Peyman Abbaszadeh, Ph.D.</a></h4>
+            <h4 class="mt-3 mb-1"><a href="https://www.pdx.edu/profile/peyman-abbaszadeh">Peyman Abbaszadeh, Ph.D.</a></h4>
             <p class="mb-1">Assistant Professor &amp; Lab Director</p>
             <p class="mb-1">Department of Civil and Environmental Engineering<br>Portland State University</p>
             <p><a href="mailto:pabbaszadeh@pdx.edu">pabbaszadeh@pdx.edu</a></p>
