@@ -7,17 +7,21 @@ nav: true
 nav_order: 5
 ---
 
-<div class="container mb-5">
-    <h3 class="text-center mb-4">Principal Investigator</h3>
-    <div class="row justify-content-center">
-        <div class="col-md-8 text-center">
-            <div class="mx-auto" style="max-width: 230px;">
-                {% include figure.html path="assets/img/prof_pic.jpg" title="Peyman Abbaszadeh" class="img-fluid rounded z-depth-1" %}
+<div class="container mb-4">
+    <h4 class="mt-4 mb-4" style="display: inline-block; border-bottom: 3px solid currentColor; padding-bottom: 5px;">Principal Investigator</h4>
+    <div class="row">
+        <div class="col-md-6 mb-4">
+            <div class="row">
+                <div class="col-md-6 text-center">
+                    {% include figure.html path="assets/img/prof_pic.jpg" title="Peyman Abbaszadeh" class="img-fluid rounded z-depth-1" %}
+                    <h5 class="mt-2" style="font-size: 0.9em;"><a href="https://www.pdx.edu/profile/peyman-abbaszadeh">Peyman Abbaszadeh, Ph.D.</a></h5>
+                </div>
+                <div class="col-md-6">
+                    <h6 style="font-size: 0.9em;">Assistant Professor &amp; Lab Director</h6>
+                    <p style="font-size: 0.75em;">Department of Civil and Environmental Engineering<br>Portland State University</p>
+                    <p style="font-size: 0.75em;"><a href="mailto:pabbaszadeh@pdx.edu">pabbaszadeh@pdx.edu</a></p>
+                </div>
             </div>
-            <h4 class="mt-3 mb-1"><a href="https://www.pdx.edu/profile/peyman-abbaszadeh">Peyman Abbaszadeh, Ph.D.</a></h4>
-            <p class="mb-1">Assistant Professor &amp; Lab Director</p>
-            <p class="mb-1">Department of Civil and Environmental Engineering<br>Portland State University</p>
-            <p><a href="mailto:pabbaszadeh@pdx.edu">pabbaszadeh@pdx.edu</a></p>
         </div>
     </div>
 </div>
