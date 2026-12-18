@@ -1,7 +1,7 @@
 ---
 layout: post
-date: 2025-01-01 15:59:00-0400
+date: 2024-09-15 15:59:00-0400
 inline: true
 ---
 
-Anika Islam joined our group as PhD student. Welcome Anika!
+Ali Gholinia joined our group as PhD student. Welcome Ali!
