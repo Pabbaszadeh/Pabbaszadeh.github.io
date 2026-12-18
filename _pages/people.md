@@ -94,9 +94,9 @@ nav_order: 5
             <div class="row">
                 <div class="col-md-6">
                     <div class="text-center">
-                        {% include figure.html path="assets/img/students/Anika.jpeg" title="Student 3" class="img-fluid rounded z-depth-1" %}
+                        {% include figure.html path="assets/img/students/Amin.jpeg" title="Student 3" class="img-fluid rounded z-depth-1" %}
                         <h5 style="font-size: 0.9em;"> <!-- Applicant name -->
-                            Anika Islam
+                            Amin Mahdipour
                         </h5>
                         <span style="font-size: 0.75em; margin-top: -5px;">PhD student (since  01/2025)</span>
                     </div>
@@ -105,12 +105,12 @@ nav_order: 5
                     <div class="mt-0"> <!-- Margin top for spacing -->
                         <h6 style="font-size: 0.75em;">Education:</h6>
                         <p style="font-size: 0.75em;">
-                            M.Sc., Advanced Water Management, Cranfield University (UK) <br>
-                            B.Sc., Environmental Science, North South University (Bangladesh)
+                            M.Sc., Water Resources Engineering, Oregon State University <br>
+                            B.Sc., Civil Engineering, Shiraz University (Iran)
                         </p>
                         <h6 style="font-size: 0.75em;">Research Interests:</h6>
                         <p style="font-size: 0.75em;">
-                            Remote Sensing, Flood Risk Management, Geospatial Modeling and Machine Learning
+                            Data Assimilation, Downscaling, Hydraulics, Extreme Events
                         </p>
                     </div>
                 </div>
